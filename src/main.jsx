@@ -63,8 +63,8 @@ function App() {
           </div>
         </div>
         <div className="image-collage">
-          <Placeholder label="現場で働くスタッフ" className="collage-main"/>
-          <Placeholder label="チームの集合写真" className="collage-sub"/>
+          <Placeholder label="朝礼・安全確認の様子" className="collage-main"/>
+          <Placeholder label="休憩中のスタッフ" className="collage-sub"/>
           <div className="collage-caption"><b>GUARD THE FUTURE.</b><span>九州の未来を、仲間と守る。</span></div>
         </div>
       </section>
@@ -92,11 +92,23 @@ function App() {
         </div>
       </section>
 
+      <section className="work-voice">
+        <div className="work-voice-inner wrap">
+          <Placeholder label="仕事の合間に話す若手スタッフ" />
+          <div className="work-voice-copy">
+            <p className="voice-label">REAL WORKPLACE</p>
+            <blockquote>「分からないことは、<br/>すぐ隣の先輩に聞ける。」</blockquote>
+            <p>現場は2〜4名ほどのチームが中心。休憩時間には仕事以外の話で盛り上がることも。年齢や経験に関係なく、声を掛け合える職場です。</p>
+            <span>若手スタッフのある一日より</span>
+          </div>
+        </div>
+      </section>
+
       <section className="day" id="day">
         <div className="day-wrap wrap">
           <div className="day-intro">
             <div className="day-copy">
-              <SectionTitle en="ONE DAY" light>安全をつなぐ、<br/>一日のリズム。</SectionTitle>
+              <SectionTitle en="ONE DAY" light><span>安全をつなぐ、</span><span>一日のリズム。</span></SectionTitle>
               <p>交通誘導スタッフの場合</p>
               <span>仲間と声を掛け合いながら、<br/>メリハリを持って働きます。</span>
             </div>
@@ -119,6 +131,26 @@ function App() {
         </div>
       </section>
 
+      <section className="salary wrap" aria-labelledby="salary-title">
+        <div className="salary-heading">
+          <SectionTitle en="SALARY GUIDE">年齢別の給与目安。</SectionTitle>
+          <p>未経験で入社した場合のモデル月収です。<br/>働き方を考える際の参考としてご覧ください。</p>
+        </div>
+        <div className="salary-grid">
+          {[
+            ['18〜20歳','20.8〜22.5','入社1年目・未経験'],
+            ['21〜25歳','22.0〜24.5','入社1〜3年目'],
+            ['26〜30歳','24.0〜27.0','資格手当を含む例']
+          ].map(([age,amount,note]) => <article className="salary-card" key={age}>
+            <span className="salary-age">{age}</span>
+            <div><small>モデル月収</small><strong>{amount}</strong><b>万円</b></div>
+            <p>{note}</p>
+          </article>)}
+        </div>
+        <div className="salary-note"><b>算出条件</b><span>月22日勤務＋各種手当を想定した総支給額の目安</span></div>
+        <p className="provisional">※上記はデザイン確認用の仮金額です。実際の給与は勤務地・勤務日数・資格・各種手当により異なります。公開前に採用条件に基づく正式な金額へ差し替えてください。</p>
+      </section>
+
       <section className="jobs wrap" id="jobs">
         <SectionTitle en="OPEN POSITIONS">募集中の仕事。</SectionTitle>
         <div className="job-list">
@@ -135,7 +167,7 @@ function App() {
           <dl>
             {[
               ['応募資格','18歳以上（警備業法による）／経験・学歴不問'],
-              ['給与','月給・日給は勤務地・雇用形態により異なります'],
+              ['給与','月収目安 20.8万円〜（勤務地・勤務日数・雇用形態により異なります）'],
               ['勤務時間','8:00〜17:00（現場により変動あり）'],
               ['待遇','社会保険完備、制服・車両貸与、資格取得支援、交通費支給'],
               ['勤務地','福岡県・佐賀県・長崎県の各現場']
