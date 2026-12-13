@@ -59,7 +59,7 @@ body { margin: 0; }
 .btn-row { display: flex; flex-wrap: wrap; gap: 16px; margin-top: 40px; }
 
 /* Header */
-.header { position: relative; z-index: 20; display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 16px 48px; border-bottom: 1px solid var(--line); background: var(--bg); }
+.header { --bg: #fff; --text: #0A1633; --sub: #5E6A85; --acc: #1565E0; --on-acc: #fff; --line: rgba(10,22,51,.12); position: relative; z-index: 20; display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 16px 48px; border-bottom: 1px solid var(--line); background: var(--bg); }
 .brand { display: flex; align-items: center; gap: 12px; text-decoration: none; color: var(--text) !important; }
 .brand img { width: 58px; height: auto; display: block; }
 .brand b { display: block; font-size: 28px; font-weight: 400; }
